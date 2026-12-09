@@ -15,7 +15,7 @@ npm run dev
 ## About this folder
 
 This project is generated from the React demo source in
-[`packages/ag-charts-demos/src/demos/trading-terminal`](https://github.com/ag-grid/ag-charts/tree/b15.0.0/packages/ag-charts-demos/src/demos/trading-terminal) by
+[`packages/ag-charts-demos/src/demos/trading-terminal`](https://github.com/ag-grid/ag-charts/tree/release-15.0.0/packages/ag-charts-demos/src/demos/trading-terminal) by
 `tools/seeds/generate-react-seed.mjs`. The demo source lives in `src/`, with `src/main.tsx`
 mounting it. Do not edit the seed in place: change the demo source and regenerate.
 
