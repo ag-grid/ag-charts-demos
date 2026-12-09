@@ -1,9 +1,9 @@
 {
     "demo": "procurement",
     "framework": "typescript",
-    "sourceHash": "sha256-c38fef8d28800433b3085ffb9d4c7954d75c484e1c1f59f1596a0414f838bbd6",
-    "sourceCommit": "5ed5b76913b23589f31f8b01a5770fcc4161e845",
-    "pinnedVersion": "14.3.0",
+    "sourceHash": "sha256-7987aa5c63fc2bb79124bbfa59523a3ead1098a5fcc4cdb94910152e94871b1c",
+    "sourceCommit": "91357426308dfceff313fc6276c442b318963d72",
+    "pinnedVersion": "15.0.0",
     "pinSource": "release",
     "vendored": ["web-analytics/topology.ts"],
     "dist": "dist"

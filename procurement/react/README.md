@@ -15,7 +15,7 @@ npm run dev
 ## About this folder
 
 This project is generated from the React demo source in
-[`packages/ag-charts-demos/src/demos/procurement`](https://github.com/ag-grid/ag-charts/tree/release-14.3.0/packages/ag-charts-demos/src/demos/procurement) by
+[`packages/ag-charts-demos/src/demos/procurement`](https://github.com/ag-grid/ag-charts/tree/release-15.0.0/packages/ag-charts-demos/src/demos/procurement) by
 `tools/seeds/generate-react-seed.mjs`. The demo source lives in `src/`, with `src/main.tsx`
 mounting it. Do not edit the seed in place: change the demo source and regenerate.
 
@@ -23,5 +23,5 @@ Files under `src/vendored/` are copied from sibling demos that this one shares s
 
 - `src/demos/web-analytics/topology.ts`
 
-The `ag-charts-*` dependencies are pinned to 14.3.0, the release this seed was generated for.
+The `ag-charts-*` dependencies are pinned to 15.0.0, the release this seed was generated for.
 AG Charts Enterprise features show a watermark until a licence key is set.

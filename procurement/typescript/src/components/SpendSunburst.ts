@@ -52,12 +52,12 @@ export function createSpendSunburst(props: SpendSunburstProps): SpendSunburst {
                 sizeKey: 'size',
                 sizeName: 'Spend',
                 // A hairline stroke rather than a gap: spacing narrow sectors apart breaks the ring into spikes.
-                sectorSpacing: 0,
+                gap: 0,
                 cornerRadius: 2,
                 strokes: ['var(--pc-panel)'],
                 strokeWidth: 1,
                 strokeOpacity: 1,
-                padding: 4,
+                itemPadding: 4,
                 label: { fontSize: 10, minimumFontSize: 9, spacing: 2 },
                 secondaryLabel: {
                     fontSize: 11,
